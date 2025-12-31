@@ -1,4 +1,4 @@
-📌 README.md — Automated GCS → BigQuery Data Pipeline with EDA (Python & GCP)
+📌 Automated GCS → BigQuery Data Pipeline with EDA (Python & GCP)
 ⭐ Project Overview
 
 This project implements a serverless, cost-efficient data pipeline that automatically ingests CSV files from Google Cloud Storage (GCS), loads them into BigQuery, and performs Exploratory Data Analysis (EDA) using BigQuery SQL.
